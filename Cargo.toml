@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-teams"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Teams for Laravel for Rust: personal teams, memberships, invitations and a current team per user"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-teams"
+keywords = ["laravel", "teams", "multi-tenancy", "saas", "database"]
+
+[dependencies]
+laravel-rust = { version = "0.1.4", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.1.4", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
