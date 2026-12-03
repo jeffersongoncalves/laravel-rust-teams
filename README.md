@@ -2,6 +2,10 @@
 
 # Laravel Rust Teams
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-teams?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-teams/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-teams/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-teams/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-teams?style=flat-square)](LICENSE.md)
+
 Teams for [Laravel for Rust](https://laravel.com/rust): personal teams, memberships, email invitations, a current team per user, and the owner/personal-team policy rules. Everything lives in the package's own tables.
 
 Rust port of [jeffersongoncalves/laravel-teams](https://github.com/jeffersongoncalves/laravel-teams).
