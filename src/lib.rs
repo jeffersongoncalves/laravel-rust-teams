@@ -377,7 +377,8 @@ impl ServiceProvider for TeamsServiceProvider {
     }
 
     fn register(&self, app: &mut Registrar) {
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
