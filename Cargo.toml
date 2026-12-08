@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-teams"
+name = "jeffersongoncalves-laravel-rust-teams"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Teams for Laravel for Rust: personal teams, memberships, invitati
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-teams"
 keywords = ["laravel", "teams", "multi-tenancy", "saas", "database"]
+
+[lib]
+name = "laravel_rust_teams"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }

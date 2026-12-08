@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-teams](https://github.com/jeffersongonc
 
 ```toml
 [dependencies]
-laravel-rust-teams = "0.2"
+jeffersongoncalves-laravel-rust-teams = "0.2"
 ```
 
 ```rust
